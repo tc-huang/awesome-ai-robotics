@@ -27,6 +27,7 @@
 - [**open-pi-zero**](https://github.com/allenzren/open-pi-zero) by [Allen Ren](https://github.com/allenzren): An unofficial re-implementation of π0 based on the paper, pairing a pre-trained PaliGemma VLM with a separate action expert trained with flow matching.
 - [**Isaac Sim**](https://github.com/isaac-sim/IsaacSim) by NVIDIA: An open-source robotics simulator on NVIDIA Omniverse for importing robots and scenes, simulating physics and sensors, generating synthetic data, and testing robot stacks with ROS 2. [[Docs]](https://docs.isaacsim.omniverse.nvidia.com/6.2.0/index.html)
 - [**RLinf**](https://github.com/RLinf/RLinf): Reinforcement learning infrastructure for embodied and agentic AI, including large-scale RL training of VLA models. [[Paper]](https://arxiv.org/abs/2509.15965) [[RLinf-VLA Paper]](https://arxiv.org/abs/2510.06710) [[Docs]](https://rlinf.readthedocs.io/en/latest/)
+- [**Elastra**](https://github.com/WhymustIhaveaname/elastra): MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies. [[Paper]](https://arxiv.org/abs/2611.15112)
 
 ## Learning Resources
 - [**Modern Robotics: Mechanics, Planning, and Control**](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) by Kevin M. Lynch and Frank C. Park: A textbook on the fundamentals of robot kinematics, dynamics, motion planning, and control. [[PDF]](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) [[Code]](https://github.com/NxRLab/ModernRobotics)
