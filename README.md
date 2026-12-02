@@ -29,6 +29,7 @@
 - [**RLinf**](https://github.com/RLinf/RLinf): Reinforcement learning infrastructure for embodied and agentic AI, including large-scale RL training of VLA models. [[Paper]](https://arxiv.org/abs/2509.15965) [[RLinf-VLA Paper]](https://arxiv.org/abs/2510.06710) [[Docs]](https://rlinf.readthedocs.io/en/latest/)
 
 ## Learning Resources
+- [**BotsTest**](https://botstest.com/): Browse robotics learning roadmaps and find embodied AI models, datasets, and benchmarks. Robot profiles link to specification sources.
 - [**Modern Robotics: Mechanics, Planning, and Control**](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) by Kevin M. Lynch and Frank C. Park: A textbook on the fundamentals of robot kinematics, dynamics, motion planning, and control. [[PDF]](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) [[Code]](https://github.com/NxRLab/ModernRobotics)
 - [**Spinning Up in Deep RL**](https://spinningup.openai.com/en/latest/) by OpenAI: An educational resource for deep reinforcement learning, with an introduction to key RL concepts, a curated list of key papers, exercises, and clean implementations of VPG, TRPO, PPO, DDPG, TD3, and SAC. [[Code]](https://github.com/openai/spinningup)
 - [**Train an SO-101 Robot From Sim-to-Real With NVIDIA Isaac**](https://docs.nvidia.com/learning/physical-ai/sim-to-real-so-101/latest/01-overview.html) by NVIDIA: A learning path that trains a pick-and-place policy for the SO-101 arm with teleoperation data in simulation, then deploys it to the real robot.
